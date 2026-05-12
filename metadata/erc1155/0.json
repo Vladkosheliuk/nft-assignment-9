@@ -1,0 +1,19 @@
+{
+  "name": "Character #0 - Fire Knight",
+  "description": "ERC-1155 game character NFT.",
+  "image": "ipfs://bafybeicrimaqrtzavv74txgablmkp7q6znuruzrywwmewuc4jgmb6c47xm/0.png",
+  "attributes": [
+    {
+      "trait_type": "color",
+      "value": "Red"
+    },
+    {
+      "trait_type": "strength",
+      "value": 90
+    },
+    {
+      "trait_type": "rarity",
+      "value": "Rare"
+    }
+  ]
+}

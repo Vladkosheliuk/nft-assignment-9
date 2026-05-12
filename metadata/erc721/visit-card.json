@@ -1,0 +1,23 @@
+{
+  "name": "Student Visit Card - Vladyslav",
+  "description": "Soulbound ERC-721 student visit card NFT.",
+  "image": "ipfs://bafybeicrimaqrtzavv74txgablmkp7q6znuruzrywwmewuc4jgmb6c47xm/visit-card.png",
+  "attributes": [
+    {
+      "trait_type": "studentName",
+      "value": "Vladyslav"
+    },
+    {
+      "trait_type": "studentID",
+      "value": "STU2025001"
+    },
+    {
+      "trait_type": "course",
+      "value": "Blockchain Development"
+    },
+    {
+      "trait_type": "year",
+      "value": "2025"
+    }
+  ]
+}

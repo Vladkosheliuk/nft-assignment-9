@@ -1,0 +1,19 @@
+{
+  "name": "Character #9 - Crystal Dragon",
+  "description": "ERC-1155 game character NFT.",
+  "image": "ipfs://bafybeicrimaqrtzavv74txgablmkp7q6znuruzrywwmewuc4jgmb6c47xm/9.png",
+  "attributes": [
+    {
+      "trait_type": "color",
+      "value": "Purple"
+    },
+    {
+      "trait_type": "strength",
+      "value": 100
+    },
+    {
+      "trait_type": "rarity",
+      "value": "Mythic"
+    }
+  ]
+}

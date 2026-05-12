@@ -1,0 +1,19 @@
+{
+  "name": "Character #6 - Ice Guardian",
+  "description": "ERC-1155 game character NFT.",
+  "image": "ipfs://bafybeicrimaqrtzavv74txgablmkp7q6znuruzrywwmewuc4jgmb6c47xm/6.png",
+  "attributes": [
+    {
+      "trait_type": "color",
+      "value": "Cyan"
+    },
+    {
+      "trait_type": "strength",
+      "value": 80
+    },
+    {
+      "trait_type": "rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

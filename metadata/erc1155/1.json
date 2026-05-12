@@ -1,0 +1,19 @@
+{
+  "name": "Character #1 - Water Mage",
+  "description": "ERC-1155 game character NFT.",
+  "image": "ipfs://bafybeicrimaqrtzavv74txgablmkp7q6znuruzrywwmewuc4jgmb6c47xm/1.png",
+  "attributes": [
+    {
+      "trait_type": "color",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "strength",
+      "value": 75
+    },
+    {
+      "trait_type": "rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

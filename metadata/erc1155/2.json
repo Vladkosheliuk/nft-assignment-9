@@ -1,0 +1,19 @@
+{
+  "name": "Character #2 - Forest Archer",
+  "description": "ERC-1155 game character NFT.",
+  "image": "ipfs://bafybeicrimaqrtzavv74txgablmkp7q6znuruzrywwmewuc4jgmb6c47xm/2.png",
+  "attributes": [
+    {
+      "trait_type": "color",
+      "value": "Green"
+    },
+    {
+      "trait_type": "strength",
+      "value": 68
+    },
+    {
+      "trait_type": "rarity",
+      "value": "Common"
+    }
+  ]
+}

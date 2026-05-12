@@ -1,0 +1,19 @@
+{
+  "name": "Character #5 - Thunder Warrior",
+  "description": "ERC-1155 game character NFT.",
+  "image": "ipfs://bafybeicrimaqrtzavv74txgablmkp7q6znuruzrywwmewuc4jgmb6c47xm/5.png",
+  "attributes": [
+    {
+      "trait_type": "color",
+      "value": "Yellow"
+    },
+    {
+      "trait_type": "strength",
+      "value": 86
+    },
+    {
+      "trait_type": "rarity",
+      "value": "Rare"
+    }
+  ]
+}
